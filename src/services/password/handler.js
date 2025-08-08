@@ -14,6 +14,4 @@ async function handler() {
     return password;
 }
 
-
 export default handler;
-export { permitedCharacters };

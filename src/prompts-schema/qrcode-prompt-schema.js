@@ -9,7 +9,7 @@ const QRCodePromptSchema = [
             name: "type",
             description: chalk.yellow.bold("Escolha o tamanho do QR Code (1 - GRANDE OU 2 - PEQUENO)"),
             pattern: /^[1-2]+$/,
-            message: "Escolha apenas entre a opção 1 e 2",
+            message: chalk.red.italic("Escolha apenas entre a opção 1 e 2"),
             requirede: true,
         },
     ]
