@@ -1,4 +1,5 @@
 import prompt from "prompt"
+
 import flagPromptSchema from "../../prompts-schema/flag-prompt-schema.js"
 import handler from "./handler.js"
 
